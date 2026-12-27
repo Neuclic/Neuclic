@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" role="img" aria-labelledby="usage-title usage-desc">
+  <title id="usage-title">Neuclic AI Token Usage — Magpie Local Session Aggregates</title>
+  <desc id="usage-desc">AI token usage card from Magpie on this Mac (all time, captured 2026-12-27): 386M tokens (316M input, 71M output) across 132,285 calls, plus 21.37B cache read, 201M cache write, and 8.7M reasoning tokens shown separately. Agent shares: Codex 34%, OpenCode 22%, Antigravity CLI 18%, Grok Build 9%, Claude Desktop 5%, Kimi Code 5%, WorkBuddy 4%, Others ~3%. User-stated active subscriptions listed separately: Grok Ultra, Codex 20x, Claude, Gemini x 2.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="55%" stop-color="#10131b"/>
+      <stop offset="100%" stop-color="#0c0f15"/>
+    </linearGradient>
+
+    <linearGradient id="kpiBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a202c"/>
+      <stop offset="100%" stop-color="#141923"/>
+    </linearGradient>
+
+    <linearGradient id="subPanelBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161b26"/>
+      <stop offset="100%" stop-color="#131722"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card Shell (designed for both GitHub light #fff and dark #0d1117) -->
+  <rect x="0.5" y="0.5" width="879" height="519" rx="16" fill="url(#cardBg)" stroke="#2b3242" stroke-width="1"/>
+  <rect x="1.5" y="1.5" width="877" height="517" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+
+  <!-- ================= HEADER ================= -->
+  <text x="28" y="40" class="mono" font-size="10" font-weight="600" letter-spacing="1.8" fill="#e58a4e">AI TELEMETRY · LOCAL SESSION LOGS</text>
+  <text x="28" y="66" class="sans" font-size="21" font-weight="700" fill="#f1f5f9">AI Token Usage</text>
+
+  <!-- Scope Pill (exact required wording) -->
+  <rect x="626" y="26" width="226" height="26" rx="13" fill="#19202e" stroke="#2f394d" stroke-width="1"/>
+  <circle cx="641" cy="39" r="3.2" fill="#56b6c2"/>
+  <text x="652" y="42.5" class="mono" font-size="10.5" font-weight="600" fill="#d7e1ef">Magpie · this Mac · all time</text>
+  <text x="852" y="67" text-anchor="end" class="sans" font-size="10.5" fill="#7d889c">Agents' own session files · snapshot 2026-12-27</text>
+
+  <!-- ================= KPI SUMMARY STRIP ================= -->
+  <!-- Box 1: Headline 386M -->
+  <g>
+    <rect x="28" y="84" width="197" height="82" rx="10" fill="url(#kpiBg)" stroke="#2a3244" stroke-width="1"/>
+    <rect x="40" y="84" width="44" height="2" rx="1" fill="#e58a4e"/>
+    <text x="42" y="104" class="mono" font-size="9.5" font-weight="600" letter-spacing="1" fill="#8b96ab">TOKENS (IN + OUT)</text>
+    <text x="42" y="135" class="sans" font-size="28" font-weight="700" fill="#ffffff">386M</text>
+    <text x="42" y="154" class="mono" font-size="10.5" fill="#a2aec2">316M in · 71M out</text>
+  </g>
+
+  <!-- Box 2: Calls -->
+  <g>
+    <rect x="237" y="84" width="197" height="82" rx="10" fill="url(#kpiBg)" stroke="#2a3244" stroke-width="1"/>
+    <rect x="249" y="84" width="44" height="2" rx="1" fill="#7aa2f7"/>
+    <text x="251" y="104" class="mono" font-size="9.5" font-weight="600" letter-spacing="1" fill="#8b96ab">TOTAL CALLS</text>
+    <text x="251" y="135" class="sans" font-size="27" font-weight="700" fill="#f1f5f9">132,285</text>
+    <text x="251" y="154" class="sans" font-size="10.5" fill="#8f9bb0">Direct agent requests</text>
+  </g>
+
+  <!-- Box 3: Prompt Cache (explicitly separate from 386M) -->
+  <g>
+    <rect x="446" y="84" width="197" height="82" rx="10" fill="url(#kpiBg)" stroke="#2a3244" stroke-width="1"/>
+    <rect x="458" y="84" width="44" height="2" rx="1" fill="#56b6c2"/>
+    <text x="460" y="104" class="mono" font-size="9.5" font-weight="600" letter-spacing="1" fill="#56b6c2">CACHE (SEPARATE)</text>
+    <text x="460" y="135" class="sans" font-size="27" font-weight="700" fill="#e6f7f9">21.37B</text>
+    <text x="460" y="154" class="mono" font-size="10.5" fill="#8eb4ba">read · 201M write</text>
+  </g>
+
+  <!-- Box 4: Reasoning -->
+  <g>
+    <rect x="655" y="84" width="197" height="82" rx="10" fill="url(#kpiBg)" stroke="#2a3244" stroke-width="1"/>
+    <rect x="667" y="84" width="44" height="2" rx="1" fill="#c099ff"/>
+    <text x="669" y="104" class="mono" font-size="9.5" font-weight="600" letter-spacing="1" fill="#b495e8">REASONING</text>
+    <text x="669" y="135" class="sans" font-size="27" font-weight="700" fill="#f5efff">8.7M</text>
+    <text x="669" y="154" class="sans" font-size="10.5" fill="#8f9bb0">Logged reasoning tokens</text>
+  </g>
+
+  <!-- ================= AGENT BREAKDOWN ================= -->
+  <line x1="28" y1="184" x2="852" y2="184" stroke="#222a38" stroke-width="1"/>
+
+  <text x="28" y="205" class="mono" font-size="10" font-weight="600" letter-spacing="1.4" fill="#cbd5e1">AGENT BREAKDOWN</text>
+
+  <!-- Bar Scale Ticks (0% to 40% over x=178..578, 10px per 1%) -->
+  <text x="178" y="205" class="mono" font-size="9" fill="#5f6b80">0%</text>
+  <text x="278" y="205" text-anchor="middle" class="mono" font-size="9" fill="#5f6b80">10%</text>
+  <text x="378" y="205" text-anchor="middle" class="mono" font-size="9" fill="#5f6b80">20%</text>
+  <text x="478" y="205" text-anchor="middle" class="mono" font-size="9" fill="#5f6b80">30%</text>
+  <text x="578" y="205" text-anchor="end" class="mono" font-size="9" fill="#5f6b80">40%</text>
+
+  <!-- Right Column Headers -->
+  <text x="646" y="205" text-anchor="end" class="mono" font-size="9" letter-spacing="0.8" fill="#6b778d">SHARE</text>
+  <text x="726" y="205" text-anchor="end" class="mono" font-size="9" letter-spacing="0.8" fill="#6b778d">TOKENS</text>
+  <text x="852" y="205" text-anchor="end" class="mono" font-size="9" letter-spacing="0.8" fill="#6b778d">CALLS</text>
+
+  <!-- Subtle Vertical Gridlines behind bars -->
+  <g stroke="#222a38" stroke-width="1" stroke-dasharray="2 3">
+    <line x1="278" y1="214" x2="278" y2="404"/>
+    <line x1="378" y1="214" x2="378" y2="404"/>
+    <line x1="478" y1="214" x2="478" y2="404"/>
+    <line x1="578" y1="214" x2="578" y2="404"/>
+  </g>
+  <line x1="178" y1="214" x2="178" y2="404" stroke="#2c3547" stroke-width="1"/>
+
+  <!-- 8 Horizontal Bar Rows (step 24px: baseline y = 228, 252, 276, 300, 324, 348, 372, 396) -->
+
+  <!-- Row 1: Codex — 34% (33.6%) · 130M · 61,049 calls -->
+  <text x="28" y="229" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">Codex</text>
+  <rect x="178" y="219" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="219" width="336" height="12" rx="3" fill="#e58a4e"/>
+  <text x="646" y="229" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">34%</text>
+  <text x="726" y="229" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">130M</text>
+  <text x="852" y="229" text-anchor="end" class="mono" font-size="11" fill="#8592a8">61,049 calls</text>
+
+  <!-- Row 2: OpenCode — 22% (22.0%) · 85M · 23,658 calls -->
+  <text x="28" y="253" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">OpenCode</text>
+  <rect x="178" y="243" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="243" width="220" height="12" rx="3" fill="#56b6c2"/>
+  <text x="646" y="253" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">22%</text>
+  <text x="726" y="253" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">85M</text>
+  <text x="852" y="253" text-anchor="end" class="mono" font-size="11" fill="#8592a8">23,658 calls</text>
+
+  <!-- Row 3: Antigravity CLI — 18% (18.1%) · 70M · 5,933 calls -->
+  <text x="28" y="277" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">Antigravity CLI</text>
+  <rect x="178" y="267" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="267" width="181" height="12" rx="3" fill="#7aa2f7"/>
+  <text x="646" y="277" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">18%</text>
+  <text x="726" y="277" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">70M</text>
+  <text x="852" y="277" text-anchor="end" class="mono" font-size="11" fill="#8592a8">5,933 calls</text>
+
+  <!-- Row 4: Grok Build — 9% (8.8%) · 34M · 275 calls -->
+  <text x="28" y="301" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">Grok Build</text>
+  <rect x="178" y="291" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="291" width="88" height="12" rx="3" fill="#c099ff"/>
+  <text x="646" y="301" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">9%</text>
+  <text x="726" y="301" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">34M</text>
+  <text x="852" y="301" text-anchor="end" class="mono" font-size="11" fill="#8592a8">275 calls</text>
+
+  <!-- Row 5: Claude Desktop — 5% · 21M · 29,683 calls -->
+  <text x="28" y="325" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">Claude Desktop</text>
+  <rect x="178" y="315" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="315" width="54" height="12" rx="3" fill="#d99b66"/>
+  <text x="646" y="325" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">5%</text>
+  <text x="726" y="325" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">21M</text>
+  <text x="852" y="325" text-anchor="end" class="mono" font-size="11" fill="#8592a8">29,683 calls</text>
+
+  <!-- Row 6: Kimi Code — 5% · 20M · 5,582 calls -->
+  <text x="28" y="349" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">Kimi Code</text>
+  <rect x="178" y="339" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="339" width="52" height="12" rx="3" fill="#7ec699"/>
+  <text x="646" y="349" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">5%</text>
+  <text x="726" y="349" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">20M</text>
+  <text x="852" y="349" text-anchor="end" class="mono" font-size="11" fill="#8592a8">5,582 calls</text>
+
+  <!-- Row 7: WorkBuddy — 4% · 16M · 3,151 calls -->
+  <text x="28" y="373" class="sans" font-size="12.5" font-weight="600" fill="#eef2f7">WorkBuddy</text>
+  <rect x="178" y="363" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="363" width="41" height="12" rx="3" fill="#89b4fa"/>
+  <text x="646" y="373" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#f1f5f9">4%</text>
+  <text x="726" y="373" text-anchor="end" class="mono" font-size="11.5" fill="#cbd5e1">16M</text>
+  <text x="852" y="373" text-anchor="end" class="mono" font-size="11" fill="#8592a8">3,151 calls</text>
+
+  <!-- Row 8: Others — ~3% (2.7%) · 10.4M · 2,954 calls -->
+  <text x="28" y="397" class="sans" font-size="12.5" font-weight="500" fill="#b4bfd4">Others *</text>
+  <rect x="178" y="387" width="400" height="12" rx="3" fill="#181e2a"/>
+  <rect x="178" y="387" width="27" height="12" rx="3" fill="#64748b"/>
+  <text x="646" y="397" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1">~3%</text>
+  <text x="726" y="397" text-anchor="end" class="mono" font-size="11.5" fill="#9aa5b8">10.4M</text>
+  <text x="852" y="397" text-anchor="end" class="mono" font-size="11" fill="#8592a8">2,954 calls</text>
+
+  <!-- Footnote -->
+  <text x="28" y="423" class="sans" font-size="10.2" fill="#7d889c">* Others: DeepSeek Harness (5.7M), Devin (4.7M), and smaller. Cache excluded from 386M headline; estimated cost omitted (flat plans, unpriced calls).</text>
+
+  <!-- ================= ACTIVE SUBSCRIPTIONS (SEPARATE FROM MAGPIE) ================= -->
+  <rect x="28" y="440" width="824" height="58" rx="10" fill="url(#subPanelBg)" stroke="#283144" stroke-width="1"/>
+
+  <text x="44" y="464" class="mono" font-size="10" font-weight="600" letter-spacing="1.4" fill="#cbd5e1">ACTIVE SUBSCRIPTIONS</text>
+  <text x="44" y="482" class="sans" font-size="10.5" fill="#7d889c">User-stated plans · separate from measured totals</text>
+
+  <!-- 4 Subscription Pills -->
+  <g>
+    <!-- Grok Ultra -->
+    <rect x="414" y="454" width="100" height="30" rx="15" fill="#1d2433" stroke="#343f56" stroke-width="1"/>
+    <circle cx="430" cy="469" r="3" fill="#c099ff"/>
+    <text x="440" y="473" class="sans" font-size="12" font-weight="600" fill="#e6edf7">Grok Ultra</text>
+
+    <!-- Codex 20x -->
+    <rect x="524" y="454" width="102" height="30" rx="15" fill="#1d2433" stroke="#343f56" stroke-width="1"/>
+    <circle cx="540" cy="469" r="3" fill="#e58a4e"/>
+    <text x="550" y="473" class="sans" font-size="12" font-weight="600" fill="#e6edf7">Codex 20x</text>
+
+    <!-- Claude -->
+    <rect x="636" y="454" width="84" height="30" rx="15" fill="#1d2433" stroke="#343f56" stroke-width="1"/>
+    <circle cx="652" cy="469" r="3" fill="#d99b66"/>
+    <text x="662" y="473" class="sans" font-size="12" font-weight="600" fill="#e6edf7">Claude</text>
+
+    <!-- Gemini × 2 -->
+    <rect x="730" y="454" width="106" height="30" rx="15" fill="#1d2433" stroke="#343f56" stroke-width="1"/>
+    <circle cx="746" cy="469" r="3" fill="#7aa2f7"/>
+    <text x="756" y="473" class="sans" font-size="12" font-weight="600" fill="#e6edf7">Gemini &#xd7; 2</text>
+  </g>
+</svg>
