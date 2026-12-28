@@ -3,8 +3,8 @@
 **AI Agent Engineer** — building reliable AI coding and agent systems, tool integrations, and browser-based workspaces.
 
 - **Education:** B.S. Computer Science, South China University of Technology (2022–2026)
-- **Status & Languages:** Canadian permanent resident · English & Chinese (working languages)
-- **Open to:** Shenzhen · Beijing · Hangzhou · Canada · UK
+- **Languages:** English & Chinese (working languages)
+- **Open to:** Vancouver, Toronto, London (no work visa required) · US (TN visa) · Shenzhen, Beijing, Hangzhou
 
 ![CD jewel-case spine shelf — ChatGPT, Claude, Grok, Gemini, Magpie, T3 Code, Go, TypeScript, Python, Rust, Docker, Kubernetes, Claude-Cage](./assets/cd-spines.svg)
 
