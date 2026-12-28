@@ -1,7 +1,7 @@
 # Notes: Sources, Metrics, and Caveats
 
 ## Sources
-- `sources/BRIEF.md` — Positioning, strict curation rules, stack list, verified `Lee-xeo/Claude-Cage` merged PRs, work context, and visual design requirements.
+- `sources/BRIEF.md` — Positioning, curation rules, stack list, verified `Lee-xeo/Claude-Cage` merged PRs, technical focus areas, and visual design requirements.
 - `sources/magpie-usage-all-aggregates.txt` — Read-only local output of `magpie usage all` captured on this Mac on `2026-12-27`.
 - `sources/previous-github-profile-README.md` & `sources/previous-github-bio.txt` — Prior drafts consulted strictly as fact references, not copied in layout or curation.
 
@@ -26,8 +26,8 @@
 
 ## Curation & Caveats
 - **Open source:** Only `Lee-xeo/Claude-Cage` (collaborator with `write` access, 17 merged PRs) is featured, highlighting 5 representative PRs (`#1645`, `#1641`, `#1639`, `#1638`, `#1625`). Dropped `yetone/magpie` issue `#8506`, `open-offerflow`, `tft`, `itsaplan` fork PRs, and course/toy repositories.
-- **Stack & terminology:** Strictly limited to `Go`, `TypeScript`, `Python`, `Agent Harness`, `AG-UI`, `MCP`, `RAG`, `Docker`, and `SDLC`. Dropped `Fastify`, `Monorepo`, and `Multi-Agent`.
-- **Work context:** References DinTal (深圳夸夸菁领, regular full-time AI Agent platform engineer), early construction of FDE Workbench inside DinTalClaw Web (`502` authored commits from `2026-07-09` to `2026-08-14`, kept high-level with no internal secrets), and the Luxshare agent-development internship (`Mar–Jun 2026`).
+- **Stack & writing style:** Kept concise and plain (`Go`, `TypeScript`, `Python`, `Docker`, `MCP`, `RAG`), avoiding framework and process buzzwords in favor of everyday engineering language.
+- **Focus areas:** Describes high-level technical directions only—reliable AI coding and agent systems, connecting models to tools and sandboxes, browser-based workspaces, and practical engineering workflows—without naming employers, internships, or internal company projects.
 - **Website status:** As of `2026-12-27`, `https://neuclic.github.io/personal-llm-wiki/` returned HTTP 200 while `https://neuclic.github.io/` returned HTTP 404. Both links are included, with the root portfolio marked honestly as in progress and no nonexistent posts claimed.
 - **SVG light/dark compatibility:** Both `assets/vinyl-stack.svg` and `assets/ai-usage.svg` are self-contained (inline vector shapes and system font stacks only; no external fonts, scripts, or image hosts) with an opaque obsidian card surface and hairline border designed to render cleanly on both GitHub light (`#ffffff`) and dark (`#0d1117`) themes, avoiding duplicate dark-variant files.
-- **Privacy & publishing:** No emails, credentials, account names, session IDs, or API keys are included. Nothing was pushed, published, or changed on GitHub.
+- **Privacy & publishing:** No employer names, internal project details, emails, credentials, account names, session IDs, or API keys are included. Nothing was pushed, published, or changed on GitHub.

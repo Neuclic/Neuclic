@@ -1,6 +1,6 @@
 # 花梦燃 (Neuclic)
 
-**AI Agent / Agent Harness Engineer** — building reliable agent platforms, protocol integrations, and browser-hosted workbenches.
+**AI Agent Engineer** — building reliable AI coding and agent systems, tool integrations, and browser-based workspaces.
 
 - **Education:** B.S. Computer Science, South China University of Technology (2022–2026)
 - **Status & Languages:** Canadian permanent resident · English & Chinese (working languages)
@@ -18,20 +18,21 @@
 
 <sub>Token usage, May 6 – Dec 27, 2026: <b>129.3B tokens</b> (3.87B uncached) across 199 active days, 11 clients and 79 models — combined from Mac Magpie historical snapshots, the Windows workstation, and the Linux workspace, and rendered with open-source tokscale. Click the chart to open the interactive version on <a href="https://neuclic.github.io/#ai-usage">neuclic.github.io</a>.</sub>
 
-## Work
+## Focus
 
-- **DinTal** — Full-time AI Agent platform engineer working on session and model integration, AG-UI streaming, MCP tooling, and engineering workbenches.
-- **FDE Workbench (DinTalClaw Web)** — A browser-hosted digital-employee authoring workbench inside DinTalClaw Web. Contributed 502 authored commits (2026-07-09 – 2026-08-14) during early construction across host-bridge and iframe `MessageChannel` boundaries, workspace isolation, data-source connection handoff, and task/metadata authoring.
-- **Luxshare** — Agent-development intern (Mar–Jun 2026).
+- **AI coding & agent systems** — Long-running agents with durable session state, streaming responses, and predictable failure handling.
+- **Connecting models to tools** — Integrating language models with external tools (MCP), document retrieval (RAG), and isolated sandboxes.
+- **Browser-based workspaces** — Web interfaces where developers can configure, run, and inspect agent tasks safely.
+- **Practical engineering workflows** — Everyday developer tooling, clear error diagnostics, and reproducible environments.
 
 ## Open Source
 
 - **[`Lee-xeo/Claude-Cage`](https://github.com/Lee-xeo/Claude-Cage)** — Collaborator (write access), **17 merged PRs**. Representative contributions:
-  - [`#1645`](https://github.com/Lee-xeo/Claude-Cage/pull/1645) — Stopped browser tab creation from immediately dropping external network on control timeout.
-  - [`#1641`](https://github.com/Lee-xeo/Claude-Cage/pull/1641) — Recorded guest memory pressure during browser checks and retried after relief.
-  - [`#1639`](https://github.com/Lee-xeo/Claude-Cage/pull/1639) — Enforced explicit outbound NIC selection in proxy routing so invalid choices fail instead of silently rebinding.
-  - [`#1638`](https://github.com/Lee-xeo/Claude-Cage/pull/1638) — Preserved session monitoring and automatic handoff after `/clear`.
-  - [`#1625`](https://github.com/Lee-xeo/Claude-Cage/pull/1625) — Preserved structured `node.<stage>.<reason>` diagnostic codes on proxy dial failures.
+  - [`#1645`](https://github.com/Lee-xeo/Claude-Cage/pull/1645) — Prevented opening a browser tab from dropping external network access on a control timeout.
+  - [`#1641`](https://github.com/Lee-xeo/Claude-Cage/pull/1641) — Logged guest memory pressure during browser checks and retried once memory freed up.
+  - [`#1639`](https://github.com/Lee-xeo/Claude-Cage/pull/1639) — Made proxy routing fail clearly on an invalid outbound network interface instead of silently switching interfaces.
+  - [`#1638`](https://github.com/Lee-xeo/Claude-Cage/pull/1638) — Kept session monitoring and automatic account handoff working after `/clear`.
+  - [`#1625`](https://github.com/Lee-xeo/Claude-Cage/pull/1625) — Kept structured error codes (`node.<stage>.<reason>`) intact when proxy connections fail.
 
 ## Writing
 
@@ -40,4 +41,4 @@
 
 ---
 
-**Stack:** Go · TypeScript · Python · Agent Harness · AG-UI · MCP · RAG · Docker · SDLC
+**Stack:** Go · TypeScript · Python · Docker · MCP · RAG
