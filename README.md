@@ -6,9 +6,9 @@
 - **Status & Languages:** Canadian permanent resident · English & Chinese (working languages)
 - **Open to:** Shenzhen · Beijing · Hangzhou · Canada · UK
 
-![Neuclic Tech Stack — Go, TypeScript, Python, Agent Harness, AG-UI, MCP, RAG, Docker, SDLC](./assets/vinyl-stack.svg)
+![CD jewel-case spine shelf — ChatGPT, Claude, Grok, Gemini, Magpie, T3 Code, Go, TypeScript, Python, Rust, Docker, Kubernetes, Claude-Cage](./assets/cd-spines.svg)
 
-![Neuclic AI Token Usage — 386M tokens across 132,285 calls measured by Magpie on this Mac](./assets/ai-usage.svg)
+![Magpie token usage on this Mac — all time, all agents, including cache](./assets/magpie-usage.png)
 
 ## Work
 
