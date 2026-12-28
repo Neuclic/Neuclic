@@ -8,7 +8,7 @@
 
 ![CD jewel-case spine shelf — ChatGPT, Claude, Grok, Gemini, Magpie, T3 Code, Go, TypeScript, Python, Rust, Docker, Kubernetes, Claude-Cage](./assets/cd-spines.svg)
 
-![Magpie token usage on this Mac — all time, all agents, including cache](./assets/magpie-usage.png)
+![Token usage, May – Dec 2026 — 124.54B tokens including cache across Mac and workstation, measured from local agent records](./assets/token-usage.png)
 
 ## Work
 
