@@ -8,7 +8,15 @@
 
 ![CD jewel-case spine shelf — ChatGPT, Claude, Grok, Gemini, Magpie, T3 Code, Go, TypeScript, Python, Rust, Docker, Kubernetes, Claude-Cage](./assets/cd-spines.svg)
 
-![Token usage, May 6 – Dec 27 2026 — 62.34B tokens across Mac and workstation, combined from tokscale exports and rendered with open-source tokscale](./assets/token-usage.png)
+<a href="https://neuclic.github.io/#ai-usage">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/token-usage-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/token-usage-light.png">
+    <img alt="129.3B token usage in 2026 (interactive version on neuclic.github.io)" src="./assets/token-usage-light.png" width="679">
+  </picture>
+</a>
+
+<sub>Token usage, May 6 – Dec 27, 2026: <b>129.3B tokens</b> (3.87B uncached) across 199 active days, 11 clients and 79 models — combined from Mac Magpie historical snapshots, the Windows workstation, and the Linux workspace, and rendered with open-source tokscale. Click the chart to open the interactive version on <a href="https://neuclic.github.io/#ai-usage">neuclic.github.io</a>.</sub>
 
 ## Work
 
